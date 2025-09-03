@@ -1,0 +1,129 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+body {
+
+  background: #f4f4f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+header {
+
+  background: #222;
+
+  color: #fff;
+
+  padding: 20px 0;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  font-size: 2rem;
+
+}
+
+nav {
+
+  margin-top: 10px;
+
+}
+
+nav a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  margin: 0 10px;
+
+  font-weight: bold;
+
+}
+
+section {
+
+  max-width: 900px;
+
+  margin: 30px auto;
+
+  background: #fff;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+}
+
+h2 {
+
+  margin-bottom: 15px;
+
+  color: #444;
+
+}
+
+.skills span {
+
+  display: inline-block;
+
+  background: #eee;
+
+  padding: 5px 10px;
+
+  margin: 5px;
+
+  border-radius: 5px;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #222;
+
+  color: #fff;
+
+  margin-top: 30px;
+
+}
+
+/* Fade-in animation */
+
+.fade-in {
+
+  opacity: 0;
+
+  transform: translateY(20px);
+
+  transition: all 0.6s ease-in-out;
+
+}
+
+.fade-in.show {
+
+  opacity: 1;
+
+  transform: translateY(0);
+
+}
